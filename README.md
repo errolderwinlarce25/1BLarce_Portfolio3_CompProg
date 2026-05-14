@@ -1,1 +1,1 @@
-# 1BLarce_Portfolio3_CompProg
+My name is Errol Derwin G. Larce from BSChE 1B. This is my Portfolio #3 in the subject: BES 10A - Computer Fundamentals and Programming. This code uses the function declaration to show the amount of substance (moles) present in a solution, given its molairty and the volume.
